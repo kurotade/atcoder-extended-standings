@@ -24,6 +24,7 @@ EXTRA_CONTEST_IDS = {
 	"toyota-hc-2023spring",
 	"future-contest-2023-final",
 	"future-contest-2022-final",
+	"future-contest-2022-qual",
 	"future-contest-2021-final",
 	"future-contest-2021-qual",
 	"intro-heuristics",
