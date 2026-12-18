@@ -31,6 +31,7 @@ EXTRA_CONTEST_IDS = {
 	"ahc_genai_test_2026",
 	"awtf2026heuristic",
 	"awtf2025heuristic",
+	"rcl-contest-2021-long",
 }
 
 
