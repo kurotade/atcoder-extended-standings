@@ -32,6 +32,7 @@ EXTRA_CONTEST_IDS = {
 	"awtf2026heuristic",
 	"awtf2025heuristic",
 	"rcl-contest-2021-long",
+	"ajo2026heuristic-final",
 }
 
 
